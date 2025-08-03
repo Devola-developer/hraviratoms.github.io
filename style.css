@@ -1,0 +1,360 @@
+/* === Հիմնական բազային կարգավորումներ === */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 0;
+    font-family: 'Comfortaa', sans-serif;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* === Ընդհանուր կոնտեյներ === */
+.container {
+    text-align: center;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.names {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    font-weight: 400;
+    color: #cba969; /* ոսկեգույն, բայց ավելի նուրբ */
+    margin-bottom: 20px;
+    text-shadow: 
+       0 2px 4px rgba(203, 169, 105, 0.6), /* մեղմ շող */
+       0 0 10px rgba(255, 223, 130, 0.3);  /* փափուկ փայլ */
+    letter-spacing: 0.05em; /* նուրբ բացատներ */
+    line-height: 1.1;
+    font-style: normal; /* նուրբ էֆեկտի համար */
+    transition: color 0.3s ease;
+}
+
+.names:hover {
+    color: #f5de8e;
+    text-shadow: 
+       0 3px 6px rgba(245, 222, 142, 0.9), 
+       0 0 15px rgba(255, 235, 160, 0.5);
+    cursor: pointer;
+}
+
+/* === Նկարի կտրված մասեր === */
+.image-split {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.slice {
+    flex: 1;
+    height: 300px;
+    background-image: url('https://picsum.photos/600/300?grayscale');
+    background-size: 300% 100%;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.slice:nth-child(1) {
+    background-position: 0% 0;
+}
+.slice:nth-child(2) {
+    background-position: 50% 0;
+}
+.slice:nth-child(3) {
+    background-position: 100% 0;
+}
+
+/* === Վերնագիր –subtitle=== */
+.subtitle {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 18px;
+    color: #666;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+/* === Play կոճակ === */
+.play-button {
+    width: 60px;
+    height: 60px;
+    background-color: #d4af7f;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 30px auto;
+    cursor: pointer;
+    font-size: 26px;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.play-button:hover {
+    transform: scale(1.1);
+}
+
+@font-face {
+  font-family: 'SHK Dzeragir';
+  src: url('SHK_Dzeragir.woff2') format('woff2'),
+       url('SHK_Dzeragir.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.invitation-fancy {
+    font-family: 'SHK Dzeragir', cursive, 'Great Vibes', cursive, serif;
+    font-size: 58px;
+    font-weight: 1;
+    color: #d4af7f; /* ոսկեգույն երանգ */
+    margin: 20px 0;
+    letter-spacing: 1.5px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.15);
+    /* Կարելի է փոքր զարդարանք, օրինակ՝ սահեցնող էֆեկտ */
+    transition: color 0.3s ease;
+}
+
+.invitation-fancy:hover {
+    color: #f0d69e;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+
+/* === Տեքստային բլոկներ === */
+.bass {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+    margin: 10px 0;
+    font-weight: 300;
+}
+
+@font-face {
+  font-family: 'GHEA Grapalat';
+  src: url('SHK_Dzeragir.woff2') format('woff2'),
+       url('SHK_Dzeragir.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.t015__title {
+    font-family: 'GHEA Grapalat', sans-serif;
+    font-size: 60px;
+    color: black;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+
+/* === Ծրագրի նկարներ === */
+.program-image,
+.t485__img {
+    
+    display: block;
+    margin: 0 auto 25px auto;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    
+}
+
+/* === Անձնակազմի բաժին (T526) === */
+.t526__container {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 30px auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.t526__col {
+    max-width: 300px;
+    margin: 0 15px 20px 15px;
+}
+
+.t526__itemwrapper {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.t526__imgwrapper img,
+.t526__img_circle {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin: 0 auto 10px;
+}
+
+.t526__wrappercenter {
+    text-align: center;
+}
+
+.t526__persname {
+    font-size: 20px;
+    font-weight: 500;
+    font-family: 'Comfortaa', sans-serif;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.t526__persdescr {
+    font-size: 17px;
+    color: #666;
+    font-weight: 300;
+    font-family: 'Comfortaa', sans-serif;
+}
+
+.t526__perstext {
+    font-size: 16px;
+    color: #777;
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+/* === Քարտեզի հղում կոճակ === */
+.t142__wraptwo {
+    margin: 20px auto 30px auto;
+    text-align: center;
+}
+
+.t142__submit {
+    display: inline-block;
+    padding: 10px 25px;
+    font-size: 16px;
+    text-decoration: none;
+    background-color: #d4af7f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-family: 'Comfortaa', sans-serif;
+}
+
+.t142__submit:hover {
+    opacity: 0.9;
+}
+
+/* === Պատկերի բլոկի դասավորություն === */
+.t485 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* === Տեքստերի կենտրոնացում === */
+.names,
+.invitation-fancy,
+.bass,
+.t015__title {
+    text-align: center;
+}
+
+/* === Փոքր սարքերի հարմարեցում === */
+@media (max-width: 600px) {
+    .names {
+        font-size: 36px;
+    }
+
+    .invitation-fancy {
+        font-size: 28px;
+    }
+
+    .t015__title {
+        font-size: 28px;
+    }
+
+    .slice {
+        height: 180px;
+    }
+
+    .play-button {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+}
+
+/* === Հիմնական եզրափակիչ կարգավորում (T546) === */
+.t546 {
+    -webkit-font-smoothing: antialiased;
+    box-sizing: content-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    user-select: text !important;
+    pointer-events: initial !important;
+}
+.venue-name {
+    font-family: 'SHK Dzeragir', cursive, serif; /* կամ քո սիրելի ֆոնտը */
+    font-size: 45px;
+    font-weight: 10; /* Կիտաց, բայց ոչ շատ հաստ */
+    color: #000000; /* Քիչ դարչնագույն երանգ, հարմար հարսանեկան թեմային */
+    margin: 5px 0 0 0;
+    letter-spacing: 0.8px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    font-style: italic; /* Նուրբ շեշտադրում */
+}
+
+/* Օգտակար է նաև փոքր լրացուցիչ ճկունություն */
+@media (max-width: 480px) {
+    .venue-name {
+        font-size: 20px;
+    }
+}
+
+.image-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;           /* փոքրացրեցի տարածությունը՝ ավելի մոտ */
+  align-items: center;
+  margin: 30px 0;      /* հարմար վերին և ստորին բաց թողում */
+}
+
+.image-row img {
+  display: block;
+  width: auto;
+  max-height: 850px;   /* բարձրությունը ըստ ուզածդ */
+  object-fit: contain;
+  border-radius: 0;
+  user-select: none;
+  pointer-events: auto;
+  transition: transform 0.3s ease;
+}
+
+/* Իջեցնում ենք 2-րդ նկարը */
+.image-row img:nth-child(2) {
+  transform: translateY(30px); /* իջեցրու 15px, փոփոխիր ըստ ցանկության */
+}
+
+/* Իջեցման հետ համատեղ հովիվ էֆեկտ */
+.image-row img:hover {
+  transform: scale(1.08);
+  cursor: pointer;
+}
+
+/* Եթե ուզում ես 2-րդ նկարը նաև հովիվ անել՝ համատեղ */
+.image-row img:nth-child(2):hover {
+  transform: translateY(15px) scale(1.08);
+  cursor: pointer;
+}
+
